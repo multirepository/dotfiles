@@ -2,7 +2,7 @@
 alias dota-backdoor="ssh dolbaeb-dota 'powershell -Command Stop-Process -Name dota2 -Force'"
 alias m-clean="history -c && history -w"
 alias m-lock="slock & sleep 0.5 && systemctl suspend"
-alias m-upd="sudo apt update && sudo apt full-upgrade && sudo apt autoremove --purge && sudo apt autopurge && sudo apt autoclean && sudo apt clean"
+alias m-update="sudo sh -c 'apt update && apt full-upgrade && apt autopurge && apt clean'"
 
 # fast zapret control
 alias zapret-config='$HOME/zapret-configs/install.sh'
