@@ -10,3 +10,19 @@ dunst &
 slstatus &
 
 exec dbus-run-session dwm
+
+# v2
+
+export QT_QPA_PLATFORMTHEME=qt5ct
+dbus-update-activation-environment --systemd DISPLAY QT_QPA_PLATFORMTHEME XAUTHORITY
+
+setxkbmap us,ru -option grp:alt_shift_toggle
+xrandr --output HDMI-A-0 --set "Broadcast RGB" Full
+
+snixembed --fork
+feh --bg-fill /usr/share/wallpapers/userwall/wind-turbine.png &
+/usr/libexec/xfce-polkit &
+dunst &
+slstatus &
+
+exec dwm
