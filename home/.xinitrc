@@ -1,3 +1,5 @@
+# v1 ================================
+
 export QT_QPA_PLATFORMTHEME=qt5ct
 setxkbmap us,ru -option grp:alt_shift_toggle
 
@@ -11,7 +13,9 @@ slstatus &
 
 exec dbus-run-session dwm
 
-# v2
+
+
+# v2 ================================
 
 export QT_QPA_PLATFORMTHEME=qt5ct
 dbus-update-activation-environment --systemd DISPLAY QT_QPA_PLATFORMTHEME XAUTHORITY
